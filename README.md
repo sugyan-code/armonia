@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/Logo.png" width="96" alt="armonia icon"></p>
+<p align="center"><img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="96" alt="armonia icon"></p>
 
 <h1 align="center">armonia</h1>
 
