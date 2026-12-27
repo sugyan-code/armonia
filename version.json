@@ -1,8 +1,8 @@
-﻿{
+{
     "version":  "3.3.2",
     "versionCode":  59,
     "releaseUrl":  "/releases/tag/v3.3.2",
     "apkUrl":  "/releases/download/v3.3.2/armonia-v3.3.2.apk",
     "sizeBytes":  86969148,
-    "notes":  "armonia v3.3.2 release."
+    "notes":  "Music playback, video, lyrics, and downloads in armonia v3.3.2."
 }
