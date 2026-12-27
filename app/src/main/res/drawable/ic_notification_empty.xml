@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Non-empty minimal pixel to prevent Android 14/MIUI BadForegroundServiceNotificationException -->
+    <path
+        android:fillColor="#01FFFFFF"
+        android:pathData="M11,11h2v2h-2z" />
+</vector>

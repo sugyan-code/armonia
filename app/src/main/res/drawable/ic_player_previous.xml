@@ -1,0 +1,11 @@
+<!-- Nothing OS dot-matrix previous track button -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Vertical bar -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M4.5,6.2 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M4.5,9.1 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M4.5,12 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M4.5,14.9 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M4.5,17.8 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+    <!-- Triangle pointing left -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M7.9,12 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M10.5,10.6 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M10.5,13.4 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M13.5,9.1 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M13.5,12 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M13.5,14.9 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M16.5,7.6 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M16.5,10.5 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M16.5,13.5 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M16.5,16.4 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M19.5,6.2 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M19.5,9.1 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M19.5,12 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M19.5,14.9 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M19.5,17.8 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+</vector>

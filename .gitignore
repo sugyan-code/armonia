@@ -1,0 +1,156 @@
+# Gradle
+.gradle/
+.gradle-user/
+/build/
+/app/build/
+build/
+/spotify/build/
+/spotify/bin/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Local configuration file (SDK path, etc.)
+local.properties
+
+# Kotlin
+.kotlin/
+
+# Android Studio / IntelliJ / VS Code
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Log/OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Release signing & Services credentials — never commit secrets
+sources.json
+keystore.properties
+secrets.properties
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+google-services.json
+app/google-services.json
+*-firebase-adminsdk-*.json
+flux-music-13836-firebase-adminsdk-fbsvc-76e95cf252.json
+*credentials*.json
+*service-account*.json
+client_secret*.json
+spotify_spdc.txt
+*spdc*.txt
+*sp_dc*.txt
+*token*.txt
+.env
+.env.*
+*.env
+
+# Project scratch / debug artifacts
+/Banner.png
+.shots/
+.tmp_verify/
+.debug/
+.ref_meld/
+.agents/
+AGENTS.md
+*.apk
+*.aab
+*.idsig
+apk/
+bundle/
+release/
+screen_*.png
+emulator_*.png
+current_*.png
+scratch_*.png
+*dump*.xml
+*.dump.xml
+scratch/
+check_dump.py
+check_firestore.py
+scratch_print.py
+*_PROMPT.md
+desktop.ini
+test_*.py
+
+# Firebase Hosting & Web Dashboard (Private admin files)
+.firebase/
+.firebaserc
+firebase.json
+dashboard/
+app/src/main/java/com/music/armonia/data/telemetry/
+SVG_AND_SOUND_BOOSTER_GUIDE.md
+RESTORE_SETUP_GUIDE.md
+AUTOMIX_AND_QUICK_SETTINGS_SPEC.md
+.backup/
+graphify-out/
+
+# Scratch & debug scripts
+parsed_profile.txt
+parse_profile.py
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Internal docs / notes (keep only README.md public)
+RELEASE_v2.4.0_CHANGELOG.md
+RELEASE_NOTES_*.md
+UPCOMING_FEATURES.md
+ADVANCED_FEATURES_SPEC.md
+LOSSLESS_PROVIDERS_BLUEPRINT.md
+docs/LOSSLESS_PROVIDERS_BLUEPRINT.md
+
+# Local C/C++ tooling
+.clangd
+.cache/
+compile_commands.json
+
+# JVM & Compiler outputs / Crash dumps
+hs_err_pid*
+replay_pid*
+out/
+*.class
+*.dex
+
+# Editor temporary & swap files
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+ehthumbs.db
+ehthumbs_vista.db
+
+# Temporary testing screenshots, test audio & local artifacts
+search_*.png
+emulator_*.png
+current_*.png
+screen_*.png
+*.flac
+
+# Decompiled references, local backups & scratch tools
+androidx/
+dashboard_backup_safe/
+scratch/
+AUDIO_PIPELINE_REFINEMENTS.md
+
+.gradle-user-home/wrapper/dists/gradle-8.11.1-bin/bpt9gzteqjrbo1mjrsomdt32c/gradle-8.11.1-bin.zip.lck
+.gradle-user-home/wrapper/dists/gradle-8.11.1-bin/bpt9gzteqjrbo1mjrsomdt32c/gradle-8.11.1-bin.zip.part
