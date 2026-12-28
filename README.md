@@ -11,8 +11,6 @@
   <a href="#build-from-source">Build from source</a>
 </p>
 
-<p align="center"><img src="assets/readme-placeholders/hero.svg" width="900" alt="Placeholder for a wide armonia app banner"></p>
-
 armonia is an Android music app for everyday listening. Play a song, keep your queue close, follow along with lyrics, and switch to video when it’s available. You can also download music to listen to later.
 
 ## What you can do
@@ -44,19 +42,6 @@ armonia can play music already stored on your phone alongside music you find in 
   <img src="assets/screenshots/player-lyrics.png" width="32%" alt="The player with a preview of the current lyrics">
   <img src="assets/screenshots/lyrics-focus.png" width="32%" alt="Lyrics following along with the song">
 </p>
-
-<p align="center">
-  <img src="assets/screenshots/queue.png" width="48%" alt="The playback queue with songs ready to play">
-</p>
-
-<p align="center"><img src="assets/readme-placeholders/playback-gif.svg" width="88%" alt="Placeholder for a short playback GIF"></p>
-
-<p align="center">
-  <img src="assets/readme-placeholders/video-view.svg" width="45%" alt="Placeholder for a video view screenshot">
-  <img src="assets/readme-placeholders/downloads.svg" width="45%" alt="Placeholder for a downloads screenshot">
-</p>
-
-<p align="center"><sub>The wide cards are placeholders for a short player GIF and a few more screenshots. They can be replaced when the images are ready.</sub></p>
 
 ## Get armonia
 
