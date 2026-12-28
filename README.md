@@ -1,4 +1,17 @@
-<p align="center"><img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="96" alt="armonia icon"></p>
+<svg width="200" height="200">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="100" cy="100" r="100" />
+    </clipPath>
+  </defs>
+  <image 
+    href="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" 
+    width="200" 
+    height="200" 
+    preserveAspectRatio="xMidYMid slice" 
+    clip-path="url(#circle-clip)" 
+  />
+</svg>
 
 <h1 align="center">armonia</h1>
 
