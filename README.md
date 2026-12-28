@@ -38,9 +38,9 @@ armonia can play music already stored on your phone alongside music you find in 
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/ambient-player.png" width="32%" alt="armonia's full-screen music player">
-  <img src="assets/screenshots/player-lyrics.png" width="32%" alt="The player with a preview of the current lyrics">
-  <img src="assets/screenshots/lyrics-focus.png" width="32%" alt="Lyrics following along with the song">
+  <img src="assets/screenshots/ambient-player-compressed.gif" width="32%" alt="armonia's full-screen music player">
+  <img src="assets/screenshots/lyrics-focus-compressed.gif" width="32%" alt="The player with a preview of the current lyrics">
+  <img src="assets/screenshots/player-lyrics-compressed.gif" width="32%" alt="Lyrics following along with the song">
 </p>
 
 ## Get armonia
